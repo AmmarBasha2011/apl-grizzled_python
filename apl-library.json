@@ -1,0 +1,20 @@
+{
+  "name": "grizzled_python",
+  "package": "grizzled-python",
+  "version": "1.0.0",
+  "title": "مكتبة grizzled_python — مكتبة grizzled للغة APL للغة APL",
+  "description": "مكتبة grizzled للغة APL. كلمات عربية للغة APL تلف حزمة grizzled.",
+  "entry": "grizzled_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "grizzled-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "grizzled_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-grizzled_python"
+}
